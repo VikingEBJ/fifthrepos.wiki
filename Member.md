@@ -5,5 +5,7 @@
 <tr>
 **Erik Jensen**
 <tr/>
-<tr>Jefferson G<tr/>
+<tr>
+**Jefferson Gomes**
+<tr/>
 <table/>
